@@ -20,10 +20,9 @@ Expedition Mode is selected during world creation (as a gamemode like Hardcore, 
 - Each respawn creates a new character (life).
 - Players receive a starting loadout and a life quirk (if enabled).
 - A new player model is assigned.
+- Every character has their own Ender Chest.
 - Difficulty is forced and locked to **Hard**.
 - The `/spawnpoint` command is disabled.
-
-It can also appear as a custom game mode option in the world creation screen (enabled by the Expedition Mode game mode toggle), which enables the mode and locks the difficulty to Hard.
 
 Toggle also via command if op:
 
@@ -41,8 +40,8 @@ Or you can use normal `/gamerule`.
 
 On each death, the mod picks a new respawn point according to the respawn configuration. The algorithm:
 
-1. Selects a **center** (world origin, nearest stronghold, or the player's last respawn point — see `respawnCenter` in [Config](Config)).
-2. Picks a random **angle** and a **distance** from the center, within the configured min/max radius. The distance distribution can be uniform, biased toward the edge/center, or gaussian around a midpoint (see `respawnDistribution`).
+1. Selects a **center** (world origin, nearest stronghold, or the player's last respawn point, see `respawnCenter` in [Config](Config)).
+2. Picks a random point within a **distance** from the center, within the configured min/max radius. The distance distribution can be uniform, biased toward the edge/center, or gaussian around a midpoint (see `respawnDistribution`).
 3. Checks the result against **conditions**: avoids ocean biomes if configured, and enforces a minimum distance from the previous respawn point (unless the center is already the last respawn point).
 4. Retries up to 20 times if conditions aren't met; uses the last result if all attempts fail.
 
@@ -119,3 +118,5 @@ In multiplayer teams, secondary players (those who respawn near the team's main 
 If enabled (see `replacePlayerModel` in [Config](Config)), each character is assigned a custom **player model** for their life, with standard vanilla animations.
 
 Models are `.bbmodel` files (BlockBench format) with an embedded texture, placed in `assets/<namespace>/exphard_playermodels/`. Each model also requires a data-pack entry pointing to the file (see [Pack Format](Pack-Format)).
+
+Note that player "models" included in the mod are the same as the normal player model just with a different skin, but resource packs can add custom models.
