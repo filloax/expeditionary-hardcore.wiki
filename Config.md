@@ -12,6 +12,11 @@ The mod also has config ingame via Modmenu / Neoforge. They also have tooltips t
 | `preventLogbookDrop` | `true` | Prevents the Expeditioner's Logbook from being dropped, thrown, or destroyed while it belongs to the active character. |
 | `replacePlayerModel` | `true` | Assigns a random custom player model to each new character. |
 | `enableLifeQuirks` | `true` | Assigns a random life quirk to each new character. |
+| `resetEnderChest` | `true` | Reset ender chest for player on death. |
+| `enableCustomHeartsIcon`\* | `true` | Use a custom hearts icon. |
+
+\* Custom heart icons are not provided, you need a resourcepack. Mainly done to allow later adding a custom icon in the stream if we wanted to do so.
+Heart textures should be placed at same parth as vanilla hardcore heart textures, but in exphardcore namespace, so `assets/expharcore/texture/gui/sprites/hud/heart/hardcore_full.png`, `hardcore_full_blinking.png`, `hardcore_half.png`, `hardcore_half_blinking.png`.
 
 ---
 
@@ -33,9 +38,10 @@ Controls the [random respawn](Features#random-respawn) algorithm.
 
 | Value | Description |
 |---|---|
-| `WORLD_ORIGIN` | World spawn point (0, 0 by default). |
-| `STRONGHOLD` | Randomly picks from the 3 nearest strongholds to the player. |
-| `LAST_RESPAWN_POINT` | Each new respawn is relative to the previous one, creating a traveling pattern. |
+| `WORLD_ORIGIN` | Respawn position is relative to world spawn point. |
+| `STRONGHOLD` | Respawn position is relative to a stronghold. Randomly picks from the 3 nearest strongholds to the death position. |
+| `LAST_RESPAWN_POINT` | Respawn position is relative to last respawn position. |
+| `DEATH_POS` | Respawn position is relative to last death position. |
 
 **`respawnDistribution` values:**
 
