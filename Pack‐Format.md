@@ -93,6 +93,17 @@ Periodically plays a random ambient sound and optionally applies an effect.
 
 </details>
 
+<details>
+<summary><code>exphardcore:hunger_modifier</code></summary>
+
+Applies multiplicative modifier to speed of hunger drain.
+
+| Param | Type | Default | Description |
+|---|---|---|---|
+| `exhaustionMultiplier` | float| `1.05` | Multipèlier of hunger drain. >1 => drains faster, <1 => drains slower. |
+
+</details>
+
 **Example: simple attribute quirk**
 
 ```json
