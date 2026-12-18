@@ -20,7 +20,7 @@ Also, as by base APIBalego functionality anything that can be added via [datapac
 
 Overrides respawn behavior at runtime. Any field can be omitted: omitted fields fall back to the local config value.
 
-**Schema (`RespawnConfigDto`):**
+**Schema:**
 
 | Field | Type | Default | Description |
 |---|---|---|---|
@@ -53,7 +53,7 @@ Overrides respawn behavior at runtime. Any field can be omitted: omitted fields 
 
 Controls whether life quirks are active and whether the built-in quirks are included in the pool.
 
-**Schema (`ApibalegoQuirkConfig`):**
+**Schema:**
 
 | Field | Type | Default | Description |
 |---|---|---|---|
@@ -75,7 +75,7 @@ Controls whether life quirks are active and whether the built-in quirks are incl
 
 Pushes additional player model IDs from the gamemaster and optionally replaces all built-in models.
 
-**Schema (`PlayerModelApibalegoDetails`):**
+**Schema:**
 
 | Field | Type | Default | Description |
 |---|---|---|---|
@@ -90,3 +90,17 @@ Pushes additional player model IDs from the gamemaster and optionally replaces a
   "replaceBuiltins": true
 }
 ```
+
+
+---
+
+### `exphardcore:max_lives`
+
+Override max lives config, set if current life is last regardless of config.
+
+**Schema:**
+
+| Field | Type | Default | Description |
+|---|---|---|---|
+| `overrideMaxLives` | int \| null | `null ` | If set, override the `maxLives` setting server-side |
+| `overrideIsLastLife` | boolean \| null | `null ` | If set, ignore the `maxLives` setting and force current life to either be or not be the last one on death (also server-side) |
