@@ -8,8 +8,7 @@ The mod also has config ingame via Modmenu / Neoforge. They also have tooltips t
 
 | Option | Default | Description |
 |---|---|---|
-| `maxLives` | `15` | Max number of lives before game over. When a player dies on their last life,
-they become a spectator. `0` = infinite. |
+| `maxLives` | `15` | Max number of lives before game over. When a player dies on their last life, they become a spectator. `0` = infinite. |
 | `allowChangingName` | `false` | If enabled, players can change their own character name via `/exphardcore name` after the initial logbook setup. Operators can always change names regardless of this setting. |
 | `preventLogbookDrop` | `true` | Prevents the Expeditioner's Logbook from being dropped, thrown, or destroyed while it belongs to the active character. |
 | `replacePlayerModel` | `true` | Assigns a random custom player model to each new character. |
