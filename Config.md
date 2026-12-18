@@ -8,15 +8,24 @@ The mod also has config ingame via Modmenu / Neoforge. They also have tooltips t
 
 | Option | Default | Description |
 |---|---|---|
+| `maxLives` | `15` | Max number of lives before game over. When a player dies on their last life,
+they become a spectator. `0` = infinite. |
 | `allowChangingName` | `false` | If enabled, players can change their own character name via `/exphardcore name` after the initial logbook setup. Operators can always change names regardless of this setting. |
 | `preventLogbookDrop` | `true` | Prevents the Expeditioner's Logbook from being dropped, thrown, or destroyed while it belongs to the active character. |
 | `replacePlayerModel` | `true` | Assigns a random custom player model to each new character. |
 | `enableLifeQuirks` | `true` | Assigns a random life quirk to each new character. |
 | `resetEnderChest` | `true` | Reset ender chest for player on death. |
-| `enableCustomHeartsIcon`\* | `true` | Use a custom hearts icon. |
+| `deleteItemsOnDeath` | `true` | On death, deletes a share of the player's items (set by `removeItemsPercent`), never the logbook. If disabled, items drop as normal. |
+| `removeItemsPercent` | `33` | Percentage of inventory items deleted on death when `deleteItemsOnDeath` is enabled. |
+| `setDayOnRespawn` | `false` | Sets the time to day when respawning as a new character. Only in singleplayer, or when the player is alone on the server. |
+| `statsOnDeathScreen` | `true` | Shows the character's life stats on the death screen. |
+| `enableCustomHeartsIcon`\* | `false` | Use a custom hearts icon. |
+| `replaceDeathScreenRespawnText` | `true` | Replaces the respawn text on the death screen in Expedition mode. |
 
 \* Custom heart icons are not provided, you need a resourcepack. Mainly done to allow later adding a custom icon in the stream if we wanted to do so.
 Heart textures should be placed at same parth as vanilla hardcore heart textures, but in exphardcore namespace, so `assets/expharcore/texture/gui/sprites/hud/heart/hardcore_full.png`, `hardcore_full_blinking.png`, `hardcore_half.png`, `hardcore_half_blinking.png`.
+
+> No, the max lives default is not the one used for the Twitch series.
 
 ---
 
