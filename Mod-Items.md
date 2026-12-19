@@ -24,3 +24,5 @@ Fire and explosion resistant.
 We add some music discs from the community of the original run! Only in the normal user version, not cydonia ver.
 
 - [Sono Ancora Viva](https://www.youtube.com/watch?v=p794EjjPTi8) by vongola
+
+Can be found in structure loot where 13 and cat can be found, if the config for that is enabled (default)
