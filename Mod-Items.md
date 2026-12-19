@@ -18,3 +18,9 @@ On death the logbook is automatically converted into the **Expeditioner's Logboo
 The sealed form of the logbook, converted automatically from the base one on death. Functionally a standard written book.
 
 Fire and explosion resistant.
+
+## Music Discs
+
+We add some music discs from the community of the original run! Only in the normal user version, not cydonia ver.
+
+- [Sono Ancora Viva](https://www.youtube.com/watch?v=p794EjjPTi8) by vongola
